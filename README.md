@@ -1,6 +1,6 @@
 # Hey, I'm Rubén 👋
 
-I'm a **Data Cloud Architect at Deloitte**, based in Spain.
+I'm a **Data Cloud Architect at Deloitte** based in Spain.
 
 I like building stuff, trying new things, and figuring out how they work. Most of my interests revolve around data, cloud, and AI.
 
